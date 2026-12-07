@@ -65,9 +65,9 @@ function App() {
           </p>
           <div className="hero-buttons">
             <a href="#projects" className="btn btn-primary">View Projects</a>
-            <a href="/Omar_Mostafa_CV.pdf" download className="btn btn-outline">
-              Download CV
-            </a>
+           <a href="/Omar_Mostafa_CV.pdf" download className="btn btn-outline">
+  Download CV
+</a>
             <a
               href="https://github.com/om491462-del"
               target="_blank"
